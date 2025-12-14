@@ -1,0 +1,8 @@
+Курсы студента Иван Иванов:
+1. Java Programming
+2. Database Systems
+
+Через listCourses (varargs):
+1. Java Programming
+2. Database Systems
+3. Web Development
